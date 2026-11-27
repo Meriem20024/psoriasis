@@ -1,4 +1,4 @@
-# Psoriasis Pipeline (Group [XX])
+# Psoriasis Pipeline (Group [19])
 
 Which genes are expressed differently in lesional vs non-lesional skin of the same
 psoriasis patient? Dataset: GEO GSE34248 (14 patients, 28 biopsies, Affymetrix GPL570).
@@ -17,7 +17,8 @@ sudo apt update && sudo apt install -y git curl cron python3 python3-venv python
 ## Installation
 
 ```bash
-git clone [REPOSITORY URL] projet_maladie
+git clone [https://github.com/Meriem20024/psoriasis
+ ] projet_maladie
 cd projet_maladie
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt

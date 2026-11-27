@@ -10,8 +10,8 @@
 
 | File | URL | Size | SHA-256 |
 |---|---|---|---|
-| GSE34248_series_matrix.txt.gz | https://ftp.ncbi.nlm.nih.gov/geo/series/GSE34nnn/GSE34248/matrix/GSE34248_series_matrix.txt.gz | 4.2 MB | (hash) |
-| GSE34248_RAW.tar | https://ftp.ncbi.nlm.nih.gov/geo/series/GSE34nnn/GSE34248/suppl/GSE34248_RAW.tar | 151.3 MB | (hash) |
-
+| GSE34248_series_matrix.txt.gz | https://ftp.ncbi.nlm.nih.gov/geo/series/GSE34nnn/GSE34248/matrix/GSE34248_series_matrix.txt.gz | 4.2 MB | 5d1aac5377b0950832c623726f200eb00493b4ce39b4067a8b723d333617eb81 |
+| GSE34248_RAW.tar | https://ftp.ncbi.nlm.nih.gov/geo/series/GSE34nnn/GSE34248/suppl/GSE34248_RAW.tar | 151.3 MB | 56b5fad7fd9be5d1a3d33b0ee8032f88434bf7e1d7b3c561a6b32f22b92f3499 |
+| GPL570.annot.gz | https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz | 8.1 MB | d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394  |
 Public data, freely downloadable, no controlled access. The raw files are downloaded
 and verified by `run.sh` (they are not stored in the repository).
