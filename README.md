@@ -1,4 +1,4 @@
-# Psoriasis Pipeline (Group [19])
+# Psoriasis Pipeline (Group 19)
 
 Which genes are expressed differently in lesional vs non-lesional skin of the same
 psoriasis patient? Dataset: GEO GSE34248 (14 patients, 28 biopsies, Affymetrix GPL570).
@@ -17,8 +17,7 @@ sudo apt update && sudo apt install -y git curl cron python3 python3-venv python
 ## Installation
 
 ```bash
-git clone [https://github.com/Meriem20024/psoriasis
- ] projet_maladie
+git clone https://github.com/Meriem20024/psoriasis projet_maladie
 cd projet_maladie
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
@@ -63,6 +62,7 @@ scripts/               utils.sh fetch.sh clean.sh annotate.sh analyze.py add_gen
 tests/                 test_analyze.py
 data/raw/              downloaded files (read-only, not in Git)
 data/processed/        cleaned tables (not in Git)
+data/checksums.sha256  SHA-256 of the raw files (created on first run, not in Git)
 results/               outputs (not in Git)
 logs/                  timestamped logs (not in Git)
 requirements.txt       pinned Python packages
@@ -109,12 +109,15 @@ On WSL, cron only runs while WSL is running, and the service must be started wit
 
 ## Work split
 
-Member	                    Assigned Part
-Djebara Meriem	          analyze.py + test_analyze.py
-Benmerabet Mohamed Ali	fetch.sh + clean.sh
-Dahmani Lamis	          add_genes.py + annotate.sh
-Bouhamam Kenza	            utils.sh + installcron.sh
-Bouras Said		          run.sh + integration testing
+Group 19 (members in alphabetical order):
+
+| Member | Assigned part |
+|---|---|
+| Benmerabet Mohamed Ali | `fetch.sh` + `clean.sh` |
+| Bouhamam Kenza | `utils.sh` + `install_cron.sh` |
+| Bouras Said | `run.sh` + integration testing |
+| Dahmani Lamis | `add_genes.py` + `annotate.sh` |
+| Djebara Meriem | `analyze.py` + `test_analyze.py` |
 
 ## Known limits
 
@@ -126,3 +129,4 @@ these two choices (see report). Only 14 patients, one platform, no independent v
 
 If the download fails (`Download failed`, exit code 3), check your internet connection and run
 `./run.sh` again: files that were already downloaded and verified are not downloaded twice.
+
